@@ -1,0 +1,10 @@
+{
+  "name": "pkku-gallery",
+  "private": true,
+  "scripts": {
+    "cli": "node agent/cli.mjs",
+    "start": "node agent/scripts/listen.mjs",
+    "listen": "node agent/scripts/listen.mjs",
+    "links": "node agent/scripts/listen.mjs --links"
+  }
+}

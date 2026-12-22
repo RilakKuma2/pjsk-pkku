@@ -1,0 +1,27 @@
+{
+  "name": "pkku-agent",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "measure": "node scripts/measure.mjs",
+    "measure:fit": "node --import tsx scripts/calibrate.ts",
+    "measure:compare": "node --import tsx scripts/compare-calibration.ts",
+    "fonts": "node --import tsx mcp/fonts.mjs",
+    "cli": "node cli.mjs",
+    "mcp": "node mcp/start.mjs",
+    "gallery": "node --import tsx scripts/publish-gallery.mjs",
+    "start": "node scripts/listen.mjs",
+    "listen": "node scripts/listen.mjs",
+    "links": "node scripts/listen.mjs --links"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@msgpack/msgpack": "^3.1.2",
+    "@napi-rs/canvas": "^1.2.1",
+    "tsx": "^4.23.16",
+    "zod": "^3.25.76"
+  }
+}

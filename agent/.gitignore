@@ -1,0 +1,15 @@
+node_modules/
+dist/
+local/
+temptest/
+.env*
+.DS_Store
+
+# Keep font files out of commits even when copied outside local/.
+*.[oO][tT][fF]
+*.[tT][tT][fF]
+*.[tT][tT][cC]
+*.[oO][tT][cC]
+*.[wW][oO][fF][fF]
+*.[wW][oO][fF][fF]2
+*.[eE][oO][tT]

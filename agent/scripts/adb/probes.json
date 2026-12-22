@@ -1,0 +1,8 @@
+{
+  "format": "pkku-jp-1-v1",
+  "chars": "●♦▼（人ノ◥︶⌒■▌▄✚◢▲一ー─丿しつへくフレソハゝ乀丶亅）〜СГЛЗУЧЭглсзч◆◤○◯△U",
+  "size": 166,
+  "gap": 96,
+  "template": "<size=166><cspace=96>XX<i>X</i><rotate=90>X",
+  "checks": ["<size=125><cspace=-31>ノしСЛ", "<size=135><scale=0.63>●♦（ノ⌒", "<size=132><i angle=-65>し丶Сソ", "<size=128><rotate=-32>乀▼Л⌒", "<pos=-75><voffset=55><#564574><size=67.98><scale=1.1078>●"]
+}
